@@ -13,11 +13,13 @@
 
 <p align="center">
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
 </p>
 
+## Skills
 
-
+<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5">
+  <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-html5-48.png" width:48>
+</a>
 
 
 
