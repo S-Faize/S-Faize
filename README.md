@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,100:7C3AED&height=220&section=header&text=Hi%2C%20I%27m%20Sohaila%20Faize&fontSize=42&fontColor=ffffff&desc=Frontend%20Developer&descSize=22&descAlignY=68" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,100:7C3AED&height=200&section=header&text=Hi%2C%20I%27m%20Sohaila%20Faize&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Frontend%20Developer&descSize=22&descAlignY=62" />
 </p>
 
 
@@ -21,6 +21,7 @@
 <a href="https://www.w3.org/TR/CSS/#css"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-css3-48.png"     width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-javascript-48.png"  width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://tailwindcss.com"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-tailwind-css-48.png"  width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://git-scm.com"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-git-48.png"  width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://git-scm.com"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-github-48.png"  width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
 </p>
 
