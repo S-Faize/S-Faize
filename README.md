@@ -16,12 +16,23 @@
 </p>
 
 ## Skills
-
+<p>
 <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5">
-  <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-html5-48.png" width:48>
+  <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-html5-48.png" width:48 />
+</a>
+<a hreff="https://www.w3.org/TR/CSS/#css">
+ <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-css3-48.png" width:48>
 </a>
 
+<a hreff="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+ <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-javascript-48.png" width:48>
+</a>
 
+<a hreff="https://tailwindcss.com">
+ <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-tailwind-css-48.png" width:48>
+</a>
+
+</p>
 
 
 
