@@ -31,9 +31,5 @@
 <a href="https://react.dev"><img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-react-48.png" width="48" /></a>
 </p>
 
-
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-Faize&layout=donut-vertical"/>
-
 ## project coming soon
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-Faize&layout=compact"/>
