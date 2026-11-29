@@ -7,7 +7,7 @@
   I build clean, responsive and fast user interfaces with HTML, CSS, Tailwind and JavaScript.<br>
   Currently learning React.
   <p align="center">
-  🔭 Open to junior frontend roles and internships (on-site or remote)
+  ✔ Open to junior frontend roles and internships (on-site or remote)
 </p>
 </p>
 
