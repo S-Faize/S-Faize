@@ -21,9 +21,13 @@
 <a href="https://www.w3.org/TR/CSS/#css"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-css3-48.png"     width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-javascript-48.png"  width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://tailwindcss.com"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-tailwind-css-48.png"  width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://git-scm.com"> <img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-github-48.png"  width="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+</p>
 
 
-
+## Currently Learning
+<p>
+<a href="https://react.dev"><img src="https://github.com/S-Faize/S-Faize/blob/main/icons8-react-48.png" width="48" /></a>
 </p>
 
 
